@@ -14,7 +14,7 @@ import QicDataProtection from "../component/qic/QicDataProtection";
 import QicChatButton from "../component/qic/QicChatButton";
 
 // export const serverRoute = "http://localhost:8080";
-export const serverRoute = "https://qse-production.up.railway.app";
+export const serverRoute = "https://qic-se1-production.up.railway.app";
 export const socket = io(serverRoute);
 
 const Main = () => {
